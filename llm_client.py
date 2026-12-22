@@ -26,7 +26,7 @@ def get_llm_client() -> OpenAI:
     return OpenAI(
         api_key=openrouter_api_key,
         base_url=os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
-        default_headers={    )
+    )
 
 
 # The Coder agent produces structured output at scale — use the
