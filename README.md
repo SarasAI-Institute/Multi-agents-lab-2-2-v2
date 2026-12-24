@@ -5,6 +5,8 @@ Build Autonomous Multi-Agent Systems · Saras AI Institute
 
 ---
 
+> **Python version:** Use **Python 3.11–3.13** (Python 3.14+ is not yet supported by all dependencies such as `chromadb`/`onnxruntime`).
+
 ## What you are building
 
 The Coder agent is the second node in the multi-agent software
